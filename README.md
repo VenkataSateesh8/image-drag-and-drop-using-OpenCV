@@ -53,7 +53,7 @@ Video Capture → Hand Detection → Gesture Recognition → Object Position Upd
 
 ## Project Structure
 
----
+--- text
 Virtual-Image-Drag-Drop/
 │
 ├── images/
@@ -62,7 +62,6 @@ Virtual-Image-Drag-Drop/
 ├── main.py
 ├── requirements.txt
 └── README.md
-
 ---
 
 ## Installation Guide
