@@ -1,4 +1,3 @@
-# Virtual-Image-Drag-and-Drop-Using-OpenCV
 # Virtual Image Drag and Drop using OpenCV
 
 ## Project Description
