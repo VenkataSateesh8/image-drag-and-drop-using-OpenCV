@@ -110,7 +110,7 @@ python main.py
 
 ---
 
-## 👨‍💻 Conclusion
+## Conclusion
 
 This project showcases the power of computer vision in building touchless interaction systems. It demonstrates real-time gesture recognition and object manipulation using OpenCV and MediaPipe, making it a strong foundation for advanced Human-Computer Interaction applications.
 
