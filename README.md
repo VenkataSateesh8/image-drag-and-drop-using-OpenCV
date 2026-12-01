@@ -1,7 +1,7 @@
 # Virtual-Image-Drag-and-Drop-Using-OpenCV
-# 🖐️ Virtual Image Drag and Drop using OpenCV
+# Virtual Image Drag and Drop using OpenCV
 
-## 📌 Project Description
+## Project Description
 
 The Virtual Image Drag and Drop System is a real-time computer vision application that enables users to interact with digital images using hand gestures. This project eliminates the need for a physical mouse by allowing users to drag and move on-screen images through natural finger movements captured via webcam.
 
@@ -9,13 +9,13 @@ The system demonstrates practical implementation of Human-Computer Interaction (
 
 ---
 
-## 🎯 Project Objective
+## Project Objective
 
 To develop a touchless interactive system that allows users to drag and reposition images on the screen using real-time hand gesture recognition.
 
 ---
 
-## 🚀 Key Features
+## Key Features
 
 - Real-time hand tracking using webcam
 - Gesture-based drag and drop functionality
@@ -26,7 +26,7 @@ To develop a touchless interactive system that allows users to drag and repositi
 
 ---
 
-## 🧠 Technical Implementation
+## Technical Implementation
 
 1. The webcam captures live video frames.
 2. Hand landmarks are detected using MediaPipe.
@@ -37,7 +37,7 @@ To develop a touchless interactive system that allows users to drag and repositi
 
 ---
 
-## 🛠️ Technologies Used
+## Technologies Used
 
 - Python
 - OpenCV
@@ -46,13 +46,13 @@ To develop a touchless interactive system that allows users to drag and repositi
 
 ---
 
-## 🏗️ System Workflow
+## System Workflow
 
 Video Capture → Hand Detection → Gesture Recognition → Object Position Update → Display Output
 
 ---
 
-## 📂 Project Structure
+## Project Structure
 
 Virtual-Image-Drag-Drop/
 │
@@ -65,33 +65,33 @@ Virtual-Image-Drag-Drop/
 
 ---
 
-## ⚙️ Installation Guide
+## Installation Guide
 
-### 1️⃣ Clone the Repository
+### Clone the Repository
 
 git clone https://github.com/yourusername/Virtual-Image-Drag-Drop.git
 
-### 2️⃣ Navigate to Project Folder
+### Navigate to Project Folder
 
 cd Virtual-Image-Drag-Drop
 
-### 3️⃣ Install Required Libraries
+### Install Required Libraries
 
 pip install -r requirements.txt
 
-### 4️⃣ Run the Application
+### Run the Application
 
 python main.py
 
 ---
 
-## 📸 Output Preview
+## Output Preview
 
 (Add project screenshot or demo GIF here)
 
 ---
 
-## 📈 Applications
+## Applications
 
 - Smart classrooms
 - Interactive presentations
@@ -101,7 +101,7 @@ python main.py
 
 ---
 
-## 🔮 Future Enhancements
+## Future Enhancements
 
 - Support for multiple draggable objects
 - Resize and rotate gestures
