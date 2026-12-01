@@ -70,7 +70,7 @@ Virtual-Image-Drag-Drop/
 
 ### Clone the Repository
 
-git clone https://github.com/yourusername/Virtual-Image-Drag-Drop.git
+git clone https://github.com/VenkataSateesh8/image-drag-and-drop-using-OpenCV.git
 
 ### Navigate to Project Folder
 
