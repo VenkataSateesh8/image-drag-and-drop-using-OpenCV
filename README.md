@@ -53,6 +53,7 @@ Video Capture → Hand Detection → Gesture Recognition → Object Position Upd
 
 ## Project Structure
 
+---
 Virtual-Image-Drag-Drop/
 │
 ├── images/
